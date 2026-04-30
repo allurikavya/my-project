@@ -1,0 +1,3 @@
+What is the difference between Method Overloading and Method Overriding?
+Overloading (Compile-time polymorphism) occurs when two or more methods in the same class have the same name but different parameters.
+Overriding (Run-time polymorphism) happens when a subclass provides a specific implementation for a method already defined in its parent class.
